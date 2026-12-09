@@ -64,7 +64,7 @@
 <td width="50%" valign="top">
   <h3>📈 Investment Portfolio Tracker</h3>
   <p>No description yet. Open the repo to see the code.</p>
-  <p><code>HTML</code> <code>★ 2</code></p>
+  <p><code>Python</code> <code>★ 2</code></p>
   <a href="https://github.com/rishabhdeepak/investment-portfolio-tracker">View repo →</a>
 </td>
 <td width="50%" valign="top">
@@ -113,7 +113,7 @@
 
 ```
    ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-   █   R I S H A B H           █
+   █     R I S H A B H      █
    ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
 ```
 
