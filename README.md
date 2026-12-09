@@ -24,7 +24,7 @@
   <br/><br/>
 
   <a href="assets/contribution-city.svg">
-    <img src="assets/contribution-city.svg" width="96%" alt="Rishabh's contribution city: one 3D tower per day, 112 contributions in the last year" />
+    <img src="assets/contribution-city.svg" width="96%" alt="Rishabh's contribution city: one 3D tower per day, 114 contributions in the last year" />
   </a>
 
   <br/>
@@ -64,7 +64,7 @@
 <td width="50%" valign="top">
   <h3>📈 Investment Portfolio Tracker</h3>
   <p>No description yet. Open the repo to see the code.</p>
-  <p><code>Python</code> <code>★ 2</code></p>
+  <p><code>HTML</code> <code>★ 2</code></p>
   <a href="https://github.com/rishabhdeepak/investment-portfolio-tracker">View repo →</a>
 </td>
 <td width="50%" valign="top">
