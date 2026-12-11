@@ -24,7 +24,7 @@
   <br/><br/>
 
   <a href="assets/contribution-city.svg">
-    <img src="assets/contribution-city.svg" width="96%" alt="Rishabh's contribution city: one 3D tower per day, 118 contributions in the last year" />
+    <img src="assets/contribution-city.svg" width="96%" alt="Rishabh's contribution city: one 3D tower per day, 119 contributions in the last year" />
   </a>
 
   <br/>
