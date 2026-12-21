@@ -24,7 +24,7 @@
   <br/><br/>
 
   <a href="assets/contribution-city.svg">
-    <img src="assets/contribution-city.svg" width="96%" alt="Rishabh's contribution city: one 3D tower per day, 123 contributions in the last year" />
+    <img src="assets/contribution-city.svg" width="96%" alt="Rishabh's contribution city: one 3D tower per day, 125 contributions in the last year" />
   </a>
 
   <br/>
@@ -82,9 +82,10 @@
   <a href="https://github.com/rishabhdeepak/django">View repo →</a>
 </td>
 <td width="50%" valign="top">
-  <h3>🛠️ More to come</h3>
-  <p>New scripts and tools go here as I build them.</p>
-  <a href="https://github.com/rishabhdeepak?tab=repositories">All repositories →</a>
+  <h3>🛠️ Portfolio Website</h3>
+  <p>No description yet. Open the repo to see the code.</p>
+  <p></p>
+  <a href="https://github.com/rishabhdeepak/portfolio-website">View repo →</a>
 </td>
 </tr>
 </table>
