@@ -57,6 +57,8 @@
 
 <div align="center">
   <a href="https://github.com/rishabhdeepak/investment-portfolio-tracker"><img src="https://img.shields.io/github/stars/rishabhdeepak/investment-portfolio-tracker?style=flat-square&label=stars&color=2dd4bf" alt="investment-portfolio-tracker stars" /></a>
+  <a href="https://github.com/rishabhdeepak/portfolio-website"><img src="https://img.shields.io/github/stars/rishabhdeepak/portfolio-website?style=flat-square&label=stars&color=a78bfa" alt="portfolio-website stars" /></a>
+  <a href="https://github.com/rishabhdeepak/step-trail"><img src="https://img.shields.io/github/stars/rishabhdeepak/step-trail?style=flat-square&label=stars&color=2dd4bf" alt="step-trail stars" /></a>
 </div>
 
 <table>
@@ -68,24 +70,24 @@
   <a href="https://github.com/rishabhdeepak/investment-portfolio-tracker">View repo →</a>
 </td>
 <td width="50%" valign="top">
-  <h3>✈️ Airfare Indexer</h3>
-  <p>Automated Real-Time Airfare Price Indexing System</p>
-  <p><code>Python</code></p>
-  <a href="https://github.com/rishabhdeepak/airfare-indexer">View repo →</a>
+  <h3>✈️ Portfolio Website</h3>
+  <p>No description yet. Open the repo to see the code.</p>
+  <p><code>★ 1</code></p>
+  <a href="https://github.com/rishabhdeepak/portfolio-website">View repo →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <h3>🐍 Django</h3>
-  <p>The Web framework for perfectionists with deadlines.</p>
-  <p><code>Python</code> <code>fork</code></p>
-  <a href="https://github.com/rishabhdeepak/django">View repo →</a>
+  <h3>🐍 Step Trail</h3>
+  <p>No description yet. Open the repo to see the code.</p>
+  <p><code>Python</code> <code>★ 1</code></p>
+  <a href="https://github.com/rishabhdeepak/step-trail">View repo →</a>
 </td>
 <td width="50%" valign="top">
-  <h3>🛠️ Portfolio Website</h3>
-  <p>No description yet. Open the repo to see the code.</p>
-  <p></p>
-  <a href="https://github.com/rishabhdeepak/portfolio-website">View repo →</a>
+  <h3>🛠️ Airfare Indexer</h3>
+  <p>Automated Real-Time Airfare Price Indexing System</p>
+  <p><code>Python</code></p>
+  <a href="https://github.com/rishabhdeepak/airfare-indexer">View repo →</a>
 </td>
 </tr>
 </table>
